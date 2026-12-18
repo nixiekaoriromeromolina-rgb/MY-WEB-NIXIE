@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mis hobbis y aficiones</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+</body>
+
+<header id="inicios">
+<h1>Mis hobbies y aficiones</h1>
+<p>Actividades que me gustan hacer:</p>
+</header>
+
+<nav>
+ <a href="viajes">Viajes</a>
+ <a href="música">Música</a>
+ <a href="cine" >Cine</a>
+ <a href="tabla" >Mis preferencias</a>
+</nav>
+
+<main>
+
+     <section id="viajes">
+        <h2>Viajes</h2>
+        
+        <img src="https://s03.s3c.es/imag/_v0/1200x655/6/4/4/1200x655_coliseo-Roma-archivo.jpg"
+             alt="Viajs" width="300">
+             
+             <p>Una de mis aficiones es ir de viaje. Me gusta visitar Italia, conocer, disfrutar y pasar tiempo con amigos y familia.</p>
+             
+             <h3>¿Qué sitios debería visitar en Italia?</h3>
+             <ul>
+                 <li>Venecia</li>
+                 <li>Florencia</li>
+                 <li>Bolonia</li>
+                 <li>Verona</li>
+             </ul>
+      </section>
+      
+      <section id="música">
+            <h2>Música</h2>
+            
+            <img src="https://i.scdn.co/image/ab67616d00001e024a8c1bbd60d89887c5016245"
+                 alt="Música" width="300">
+                 
+            <p>Me gusta mucho la cantante Karol G la escucho casi siempre </p>
+            
+            <h3>Algunos estilos de música que me gustan de Karol G</h3>
+            <ol>
+                <li>Si antes te hubiera conocido</li>
+                <li>Pero Tú</li>
+                <li>Cairo</li>
+                <li>Culpables</li>
+                <li>Bby Wow</li>
+            </ol>
+            
+            <blockquote>
+                Escuchar música permite disfrutar de la letra y el ritmo .
+            </blockquote>
+          <p>Una página que utilizo para escuchar música es
+           <a href="https://open.spotify.com/intl-es" target="blank">Spotify</a>
+          </p>
+      </section>
+      
+      <section id="cine">
+          <h2>Cine</h2>
+          
+          <img src="https://planeacastellon.com/wp-content/uploads/2026/10/cine.jpg"
+               alt="Cine" width="300">
+               
+          <p>El cine es otra de mis grandes aficiones. Me gusta pasar el tiempo en el cine y entretenerme, lo disfruto mucho.</p>
+          
+          <h3>Algunos tipos de películas que me he visto ultimamente</h3>
+          <ul>
+              <li>Odisea</li>
+              <li>Spiderman</li>
+              <li>Heart of the beast</li>
+          </ul>
+          
+     </section>
+     
+     <section id="tabla">
+       <h2>Mis preferencias</h2>
+       
+       <table>
+          <tr>
+              <th>Afición</th>
+              <th>Frecuencia</th>
+              <th>Valoración</th>
+          </tr>
+          <tr>
+              <td>Viajes</td>
+              <td>Algunas veces al año.</td>
+              <td>★★★★★</td>
+          </tr>
+          <tr>
+              <td>Música</td>
+              <td>Todos los dís.</td>
+              <td>★★★★★</td>
+           </tr>
+         <tr>
+              <td>Cine</td>
+              <td>No tan a menudo pero intento ir cada ciertos tiempo.</td>
+              <td>★★★★</td>
+         </tr>   
+     </table>
+   </section>
+   
+   <p class="volver">
+       <a href="#inicio" class="botón-inicio">Volver al inicio</a>
+   </p>
+   
+</main>
+<footer>
+     <p>Web realizada en HTML y CSS - TIC 2º BACHILLERATO</p>
+     <P> 2026 Mis hobbies y aficiones</p>
+</footer>
+
+</body>
+</html>
+
+   
+        
+         
+            
